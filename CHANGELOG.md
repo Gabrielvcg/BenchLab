@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.0.26 - Unreleased
+
+- Refresh compatible Java security dependencies to the final community Spring Boot 3.5 BOM, with current Netty, Undertow, Nimbus, Commons Lang and Compress fixes; retain Java 17 and pin its patched runtime image.
+- Build the worker with supported Go 1.26.11, refresh its Alpine runtime and pin the web Nginx 1.30.8 security release.
+- Patch Vite, Vitest and source-map-js advisories, audit the web lockfile in CI and retain the resolved Java runtime inventory.
+
 ## 0.0.25 - Unreleased
 
 - Preserve recorded schema-migration identities through read-only metadata resolution before Liquibase starts; use neutral author defaults only for changes not already applied.
